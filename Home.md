@@ -2,7 +2,7 @@
 
 ## Definición del proyecto
 
-MEF - ESWifi: configuración segura de Wi-Fis para usuario final sin conocimientos técnicos.
+MEF - ESWifi: Secure Wi-Fi configuration for end users without technical knowledge.
 
 ## Equipo
 

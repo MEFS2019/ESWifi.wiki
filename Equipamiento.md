@@ -16,3 +16,5 @@ https://openwrt.org/toh/comtrend/wap-5813n
 
 ### Orange
 
+En el caso de Orange, tenemos el modelo PRV3399-b-lt. No modificamos ningún paramentro por lo que el firmware es el más actual.
+

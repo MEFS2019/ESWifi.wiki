@@ -1,10 +1,10 @@
 # ESWifi wiki!
 
-## Definición del proyecto
+## What is this project about
 
 MEF - ESWifi: Secure Wi-Fi configuration for end users without technical knowledge.
 
-## Equipo
+## Authors
 
 * Miguel Hernández
 * Esperanza Bringas
